@@ -1,0 +1,10 @@
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+pyyaml>=6.0
+lxml>=5.0
+cryptography>=42
+pytest>=8.0
+matplotlib>=3.8
+# For the federated-learning slot (not yet added):
+# torch>=2.2

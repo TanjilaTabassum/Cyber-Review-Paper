@@ -1,0 +1,55 @@
+seed,source,scheme,params,stage,pseudonym,metric,value
+0,sumo_day,fl_dp,"{""noise_multiplier"": 0}",fl_utility,,speed_mae,3.036346197128296
+0,sumo_day,fl_dp,"{""noise_multiplier"": 0}",fl_utility,,speed_rmse,3.9935810565948486
+0,sumo_day,fl_dp,"{""noise_multiplier"": 0}",fl_utility,,persistence_mae,2.3085885047912598
+0,sumo_day,fl_dp,"{""noise_multiplier"": 0}",fl_utility,,persistence_rmse,3.913374900817871
+0,sumo_day,fl_dp,"{""noise_multiplier"": 0}",fl_utility,,updates_total,173735.0
+0,sumo_day,fl_dp,"{""noise_multiplier"": 0}",fl_utility,,bytes_per_update,13572.0
+0,sumo_day,fl_dp,"{""noise_multiplier"": 0}",fl_utility,,wall_s,1912.7514259815216
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_utility,,speed_mae,2.9076035022735596
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_utility,,speed_rmse,3.8664677143096924
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_utility,,persistence_mae,2.3085885047912598
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_utility,,persistence_rmse,3.913374900817871
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_utility,,updates_total,173735.0
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_utility,,bytes_per_update,13572.0
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_utility,,wall_s,1913.72700381279
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 30}",eps_vehicle_median,11.59705227707093
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 30}",eps_vehicle_p95,17.572309097041312
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 30}",eps_vehicle_max,28.29410455414186
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 30}",eps_pseudonym_median,5.298526138535465
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 30}",eps_pseudonym_p95,5.298526138535465
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 30}",eps_pseudonym_max,7.786154548520655
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 30}",understatement_ratio_median,2.1887317291363604
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 30}",releases_per_vehicle_median,4.0
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 60}",eps_vehicle_median,11.59705227707093
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 60}",eps_vehicle_p95,17.572309097041312
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 60}",eps_vehicle_max,28.29410455414186
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 60}",eps_pseudonym_median,5.298526138535465
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 60}",eps_pseudonym_p95,7.786154548520655
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 60}",eps_pseudonym_max,7.786154548520655
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 60}",understatement_ratio_median,1.895218318687085
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 60}",releases_per_vehicle_median,4.0
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 120}",eps_vehicle_median,11.59705227707093
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 120}",eps_vehicle_p95,17.572309097041312
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 120}",eps_vehicle_max,28.29410455414186
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 120}",eps_pseudonym_median,7.786154548520655
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 120}",eps_pseudonym_p95,9.811759094632224
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 120}",eps_pseudonym_max,9.811759094632224
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 120}",understatement_ratio_median,1.4894454258263257
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 120}",releases_per_vehicle_median,4.0
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 300}",eps_vehicle_median,11.59705227707093
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 300}",eps_vehicle_p95,17.572309097041312
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 300}",eps_vehicle_max,28.29410455414186
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 300}",eps_pseudonym_median,9.811759094632224
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 300}",eps_pseudonym_p95,13.232345459509633
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 300}",eps_pseudonym_max,14.756462732485115
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 300}",understatement_ratio_median,1.1410093826749335
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 300}",releases_per_vehicle_median,4.0
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 600}",eps_vehicle_median,11.59705227707093
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 600}",eps_vehicle_p95,17.572309097041312
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 600}",eps_vehicle_max,28.29410455414186
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 600}",eps_pseudonym_median,9.811759094632224
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 600}",eps_pseudonym_p95,16.19606970276124
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 600}",eps_pseudonym_max,21.42351818926445
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 600}",understatement_ratio_median,1.0
+0,sumo_day,fl_dp,"{""noise_multiplier"": 1.0}",fl_accounting,"{""rotation_s"": 600}",releases_per_vehicle_median,4.0

@@ -1,0 +1,26 @@
+# Smoke test on synthetic grid mobility. Checks that the pipeline runs end
+# to end. Output goes to results_test/ and must never be reported.
+seeds: 2
+scenario:
+  source: synthetic
+  vehicles: 40
+  duration_s: 600
+rsu: {spacing_m: 500, radius_m: 400}
+window_s: 60
+accounting: {delta: 1.0e-5}
+pseudonym:
+  rotation_s: [60, 300]
+  silent_s: [0, 10]
+attacks:
+  membership_trials: 100
+  linker_coverage: [0.5, 1.0]
+  gate_m: [50]
+  max_gap_s: 15
+schemes:
+  - name: baseline
+  - name: central_dp
+    params: {noise_multiplier: [1.0, 4.0], vmax: 40}
+  - name: secagg
+    params: {scale: 100, threshold_frac: 0.5, dropout: [0.0, 0.2]}
+  - name: smart
+    params: {slices: 3, range_m: 300, link_compromise: [0.0, 0.1], loss: 0.0}

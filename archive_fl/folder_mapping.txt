@@ -1,0 +1,7 @@
+234654 = setting 1 (local_lr 0.1, clip 0.5, server_lr 0.003)
+235645 = setting 2 (0.1, 0.5, 0.01)
+000624 = setting 3 (0.3, 0.1, 0.003)
+001606 = setting 4 (0.3, 0.1, 0.01)
+002549 = setting 5 (0.3, 0.5, 0.003)
+003532 = setting 6 (0.3, 0.5, 0.01)
+Tuning split: train_days [0, 1], test_days [6], z = 0 and 1, repeats 1 (pilot mode). Final split: train 0-6, test 7-9.

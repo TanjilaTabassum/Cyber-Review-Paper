@@ -1,0 +1,21 @@
+# Federated GRU with client-level DP on the multi-day scenario.
+fcd: scenario/out/fcd_day_seed{day}.xml
+train_days: [0, 1]
+test_days: [6]
+repeats: 3
+rsu: {spacing_m: 400, radius_m: 300}
+accounting: {delta: 1.0e-5}
+pseudonym:
+  rotation_s: [30, 60, 120, 300, 600]
+fl:
+  round_s: 60
+  sample_s: 5
+  seq_len: 6
+  vmax: 27.78
+  hidden: 32
+  local_steps: 5
+  local_lr: 0.1
+  server_lr: 0.03    # chosen on toy data only
+  clip: 0.1          # chosen on toy data only
+  noise_multiplier: [0, 0.5, 1.0, 2.0, 4.0, 8.0]
+

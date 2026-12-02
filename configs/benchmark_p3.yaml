@@ -1,0 +1,56 @@
+# Main benchmark, Dhanmondi (Dhaka) scenario, demand period 3.0 s
+# (1200 veh/h, light). Keep under version control: this file
+# is the record of every setting reported in the paper.
+seeds: 10
+scenario:
+  source: sumo
+  fcd: scenario/out/fcd_p3_seed{seed}.xml
+  step_s: 1.0
+rsu:
+  # Coverage radius. In the Safety Pilot Model Deployment data, building
+  # blockage cut RSU-vehicle links starting at about 170 m to just over 300 m
+  # (Huang, Zhao and Peng 2017, IEEE T-ITS 18(10):2619-2628,
+  # doi:10.1109/TITS.2017.2649538). 300 m is the upper end of that range.
+  radius_m: 300
+  # Square grid. With spacing s every point is within s/sqrt(2) of an RSU,
+  # so s = 400 m gives full coverage at r = 300 m (400/sqrt(2) = 283 m).
+  # A design choice, not taken from a deployment standard.
+  spacing_m: 400
+window_s: 60
+accounting:
+  # Dwork and Roth (2014), Sec. 2.3, p. 18: delta should be smaller than the
+  # inverse of any polynomial in the database size. 1e-5 is well below
+  # 1/n for the 3.0 s scenario (n = 1200 vehicles per hour).
+  delta: 1.0e-5
+pseudonym:
+  rotation_s: [30, 60, 120, 300, 600]
+  silent_s: [0, 5, 10]
+attacks:
+  membership_trials: 500
+  linker_coverage: [0.1, 0.25, 0.5, 1.0]   # adversary strength: share of RSU cells overheard
+  gate_m: [25, 50, 100]
+  max_gap_s: 15
+schemes:
+  - name: baseline
+  - name: central_dp
+    params:
+      noise_multiplier: [0.5, 1.0, 2.0, 4.0, 8.0]
+      # Clipping bound from public data: the highest lane speed limit in the
+      # network (scenario/speed_limits.py). Fill in before running.
+      vmax: VMAX_TODO
+  - name: secagg
+    params:
+      scale: 100
+      threshold_frac: 0.5
+      dropout: [0.0, 0.1, 0.3]
+      min_clients: 3
+  - name: smart
+    params:
+      # He et al. (2007), PDA, IEEE INFOCOM, pp. 2045-2053,
+      # doi:10.1109/INFCOM.2007.237: evaluate J = 2, 3, 4 and recommend J = 3.
+      slices: 3
+      # Neighbour range for slice exchange, set equal to the RSU radius.
+      range_m: 300
+      link_compromise: [0.0, 0.05, 0.1, 0.2]
+      loss: [0.0, 0.05, 0.1]
+      max_retx: 3
